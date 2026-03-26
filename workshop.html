@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT Workshop Registration</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 40px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            width: 100%;
+            margin-top: 20px;
+            padding: 12px;
+            background: #3498db;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #2980b9;
+        }
+
+        .success {
+            color: green;
+            text-align: center;
+            margin-top: 15px;
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>IT Workshop 2026</h1>
+    <p>Register Now</p>
+</header>
+
+<div class="container">
+    <h2>Registration Form</h2>
+
+    <form id="registrationForm">
+        <label>Full Name</label>
+        <input type="text" name="name" required>
+
+        <label>Email</label>
+        <input type="email" name="email" required>
+
+        <label>Phone Number</label>
+        <input type="tel" name="phone" required>
+
+        <label>College / Organization</label>
+        <input type="text" name="college" required>
+
+        <label>Workshop Topic</label>
+        <select name="topic" required>
+            <option value="">-- Select --</option>
+            <option>Web Development</option>
+            <option>AI & Machine Learning</option>
+            <option>Cyber Security</option>
+            <option>Cloud Computing</option>
+        </select>
+
+        <label>Additional Message</label>
+        <textarea name="message" rows="3"></textarea>
+
+        <button type="submit">Register</button>
+    </form>
+
+    <div class="success" id="successMsg">
+        ✅ Registration Successful!
+    </div>
+</div>
+
+<script>
+    const form = document.getElementById('registrationForm');
+    const successMsg = document.getElementById('successMsg');
+
+    form.addEventListener('submit', function(e) {
+        e.preventDefault();
+
+        // Fake submission (for demo)
+        successMsg.style.display = 'block';
+        form.reset();
+    });
+</script>
+
+</body>
+</html>
